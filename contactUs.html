@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <h2>contact us</h2>
+    <form action="" method="get">
+        <LABEL for="firstname">first name</LABEL>
+        <input type="text" name="firstname" id="firstname"><br>
+        <label for="lastname">second name</label>
+        <input type="text" name="lastname" id="lastname">
+        <input type="submit" value="submit">
+        <label for="email">Email</label>
+        <input type="text">
+        <script>
+             $(document).ready(function() {
+
+        $("#firstname").focus(function() {
+            // document.getElementById("firstname").style.outline
+            // document.getElementById("firstname").style.border
+            $("#firstname").css("outline", "none");
+            $("#firstname").css("border", "2px solid skyblue");
+        });
+
+        $("#firstname").blur(function() {
+            $("#firstname").css("border-color", "purple");
+        });
+
+        $(lastname).on({
+            mouseenter: function () {
+                $("#lastname").css("background-color", "pink");
+            },
+            mouseleave: function () {
+                $("#lastname").css("background-color", "violet");
+            },
+            mousedown: function () {
+                $("#lastname").css("background-color", "red");
+            },
+            mouseup: function () {
+                $("#lastname").css("border-color", "silver");
+            }
+        })
+
+    });
+        </script>
+    </form>
+</body>
+</html>
